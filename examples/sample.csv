@@ -1,0 +1,6 @@
+id,age,city,score,active,joined,constant,note
+1,25,NYC,3.5,true,2025-01-01,X,hello
+2,30,LA,4.2,false,2025-02-01,X,
+3,,NYC,,true,2025-03-01,X,
+4,40,SF,2.1,false,2025-04-01,X,
+5,22,NYC,5.0,true,2025-05-01,X,
