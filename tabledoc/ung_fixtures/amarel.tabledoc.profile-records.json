@@ -1,0 +1,480 @@
+[
+ {
+  "inputs": {
+   "records": [
+    {
+     "id": 1,
+     "age": 34,
+     "city": "NYC",
+     "constant": "x",
+     "note": null
+    },
+    {
+     "id": 2,
+     "age": null,
+     "city": "NYC",
+     "constant": "x",
+     "note": null
+    },
+    {
+     "id": 3,
+     "age": 29,
+     "city": "LA",
+     "constant": "x",
+     "note": "vip"
+    },
+    {
+     "id": 4,
+     "age": 41,
+     "city": "NYC",
+     "constant": "x",
+     "note": null
+    },
+    {
+     "id": 5,
+     "age": 22,
+     "city": "SF",
+     "constant": "x",
+     "note": null
+    }
+   ]
+  },
+  "parameters": {},
+  "expect": {
+   "report": {
+    "source": "records",
+    "rows": 5,
+    "cols": 5,
+    "sampled": false,
+    "columns": [
+     {
+      "name": "id",
+      "dtype": "int",
+      "count": 5,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 5,
+      "minimum": "1",
+      "maximum": "5",
+      "mean": 3.0,
+      "stdev": 1.4142,
+      "top": [],
+      "flags": [
+       "likely_id"
+      ]
+     },
+     {
+      "name": "age",
+      "dtype": "int",
+      "count": 4,
+      "missing": 1,
+      "missing_pct": 20.0,
+      "unique": 4,
+      "minimum": "22",
+      "maximum": "41",
+      "mean": 31.5,
+      "stdev": 6.9462,
+      "top": [],
+      "flags": []
+     },
+     {
+      "name": "city",
+      "dtype": "str",
+      "count": 5,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 3,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "NYC",
+        3
+       ],
+       [
+        "LA",
+        1
+       ],
+       [
+        "SF",
+        1
+       ]
+      ],
+      "flags": []
+     },
+     {
+      "name": "constant",
+      "dtype": "str",
+      "count": 5,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 1,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "x",
+        5
+       ]
+      ],
+      "flags": [
+       "constant"
+      ]
+     },
+     {
+      "name": "note",
+      "dtype": "str",
+      "count": 1,
+      "missing": 4,
+      "missing_pct": 80.0,
+      "unique": 1,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "vip",
+        1
+       ]
+      ],
+      "flags": [
+       "constant",
+       "high_missing"
+      ]
+     }
+    ]
+   },
+   "markdown": "# 📋 tabledoc — `records`\n\n**5 rows · 5 columns**\n\n## Data-quality flags\n\n- **id** — 🔑 id?\n- **constant** — 🧊 constant\n- **note** — 🧊 constant, 🕳️ >50% missing\n\n## Columns\n\n| Column | Type | Missing | Unique | Summary | Flags |\n|--------|------|---------|--------|---------|-------|\n| id | int | 0.0% | 5 | min 1 · max 5 · μ 3.0 · σ 1.4142 | likely_id |\n| age | int | 20.0% | 4 | min 22 · max 41 · μ 31.5 · σ 6.9462 |  |\n| city | str | 0.0% | 3 | NYC×3, LA×1, SF×1 |  |\n| constant | str | 0.0% | 1 | x×5 | constant |\n| note | str | 80.0% | 1 | vip×1 | constant, high_missing |\n"
+  }
+ },
+ {
+  "inputs": {
+   "records": [
+    {
+     "k": "1",
+     "flag": "true"
+    },
+    {
+     "k": "two",
+     "flag": "false"
+    },
+    {
+     "k": "3",
+     "flag": "true"
+    }
+   ]
+  },
+  "parameters": {
+   "source": "mixed.rows"
+  },
+  "expect": {
+   "report": {
+    "source": "mixed.rows",
+    "rows": 3,
+    "cols": 2,
+    "sampled": false,
+    "columns": [
+     {
+      "name": "k",
+      "dtype": "str",
+      "count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 3,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "1",
+        1
+       ],
+       [
+        "two",
+        1
+       ],
+       [
+        "3",
+        1
+       ]
+      ],
+      "flags": [
+       "likely_id",
+       "mixed_type"
+      ]
+     },
+     {
+      "name": "flag",
+      "dtype": "bool",
+      "count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 2,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "true",
+        2
+       ],
+       [
+        "false",
+        1
+       ]
+      ],
+      "flags": []
+     }
+    ]
+   },
+   "markdown": "# 📋 tabledoc — `mixed.rows`\n\n**3 rows · 2 columns**\n\n## Data-quality flags\n\n- **k** — 🔑 id?, ⚠️ mixed types\n\n## Columns\n\n| Column | Type | Missing | Unique | Summary | Flags |\n|--------|------|---------|--------|---------|-------|\n| k | str | 0.0% | 3 | 1×1, two×1, 3×1 | likely_id, mixed_type |\n| flag | bool | 0.0% | 2 | true×2, false×1 |  |\n"
+  }
+ },
+ {
+  "inputs": {
+   "records": [
+    {
+     "id": 1,
+     "age": 34,
+     "city": "NYC",
+     "constant": "x",
+     "note": null
+    },
+    {
+     "id": 2,
+     "age": null,
+     "city": "NYC",
+     "constant": "x",
+     "note": null
+    },
+    {
+     "id": 3,
+     "age": 29,
+     "city": "LA",
+     "constant": "x",
+     "note": "vip"
+    },
+    {
+     "id": 4,
+     "age": 41,
+     "city": "NYC",
+     "constant": "x",
+     "note": null
+    },
+    {
+     "id": 5,
+     "age": 22,
+     "city": "SF",
+     "constant": "x",
+     "note": null
+    }
+   ]
+  },
+  "parameters": {
+   "sample": 3
+  },
+  "expect": {
+   "report": {
+    "source": "records",
+    "rows": 3,
+    "cols": 5,
+    "sampled": true,
+    "columns": [
+     {
+      "name": "id",
+      "dtype": "int",
+      "count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 3,
+      "minimum": "1",
+      "maximum": "3",
+      "mean": 2.0,
+      "stdev": 0.8165,
+      "top": [],
+      "flags": [
+       "likely_id"
+      ]
+     },
+     {
+      "name": "age",
+      "dtype": "int",
+      "count": 2,
+      "missing": 1,
+      "missing_pct": 33.3,
+      "unique": 2,
+      "minimum": "29",
+      "maximum": "34",
+      "mean": 31.5,
+      "stdev": 2.5,
+      "top": [],
+      "flags": []
+     },
+     {
+      "name": "city",
+      "dtype": "str",
+      "count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 2,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "NYC",
+        2
+       ],
+       [
+        "LA",
+        1
+       ]
+      ],
+      "flags": []
+     },
+     {
+      "name": "constant",
+      "dtype": "str",
+      "count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 1,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "x",
+        3
+       ]
+      ],
+      "flags": [
+       "constant"
+      ]
+     },
+     {
+      "name": "note",
+      "dtype": "str",
+      "count": 1,
+      "missing": 2,
+      "missing_pct": 66.7,
+      "unique": 1,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "vip",
+        1
+       ]
+      ],
+      "flags": [
+       "constant",
+       "high_missing"
+      ]
+     }
+    ]
+   },
+   "markdown": "# 📋 tabledoc — `records`\n\n**3 rows (sampled) · 5 columns**\n\n## Data-quality flags\n\n- **id** — 🔑 id?\n- **constant** — 🧊 constant\n- **note** — 🧊 constant, 🕳️ >50% missing\n\n## Columns\n\n| Column | Type | Missing | Unique | Summary | Flags |\n|--------|------|---------|--------|---------|-------|\n| id | int | 0.0% | 3 | min 1 · max 3 · μ 2.0 · σ 0.8165 | likely_id |\n| age | int | 33.3% | 2 | min 29 · max 34 · μ 31.5 · σ 2.5 |  |\n| city | str | 0.0% | 2 | NYC×2, LA×1 |  |\n| constant | str | 0.0% | 1 | x×3 | constant |\n| note | str | 66.7% | 1 | vip×1 | constant, high_missing |\n"
+  }
+ },
+ {
+  "inputs": {
+   "records": [
+    {
+     "k": "1",
+     "flag": "true"
+    },
+    {
+     "k": "two",
+     "flag": "false"
+    },
+    {
+     "k": "3",
+     "flag": "true"
+    }
+   ]
+  },
+  "parameters": {
+   "columns": [
+    "flag",
+    "k"
+   ],
+   "source": "explicit-order"
+  },
+  "expect": {
+   "report": {
+    "source": "explicit-order",
+    "rows": 3,
+    "cols": 2,
+    "sampled": false,
+    "columns": [
+     {
+      "name": "flag",
+      "dtype": "bool",
+      "count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 2,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "true",
+        2
+       ],
+       [
+        "false",
+        1
+       ]
+      ],
+      "flags": []
+     },
+     {
+      "name": "k",
+      "dtype": "str",
+      "count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 3,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "1",
+        1
+       ],
+       [
+        "two",
+        1
+       ],
+       [
+        "3",
+        1
+       ]
+      ],
+      "flags": [
+       "likely_id",
+       "mixed_type"
+      ]
+     }
+    ]
+   },
+   "markdown": "# 📋 tabledoc — `explicit-order`\n\n**3 rows · 2 columns**\n\n## Data-quality flags\n\n- **k** — 🔑 id?, ⚠️ mixed types\n\n## Columns\n\n| Column | Type | Missing | Unique | Summary | Flags |\n|--------|------|---------|--------|---------|-------|\n| flag | bool | 0.0% | 2 | true×2, false×1 |  |\n| k | str | 0.0% | 3 | 1×1, two×1, 3×1 | likely_id, mixed_type |\n"
+  }
+ }
+]

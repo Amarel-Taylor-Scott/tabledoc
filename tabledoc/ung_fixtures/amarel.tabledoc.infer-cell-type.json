@@ -1,0 +1,38 @@
+[
+ {
+  "inputs": {
+   "value": "42"
+  },
+  "parameters": {},
+  "expect": {
+   "type": "int"
+  }
+ },
+ {
+  "inputs": {
+   "value": "3.14"
+  },
+  "parameters": {},
+  "expect": {
+   "type": "float"
+  }
+ },
+ {
+  "inputs": {
+   "value": "2024-01-02"
+  },
+  "parameters": {},
+  "expect": {
+   "type": "date"
+  }
+ },
+ {
+  "inputs": {
+   "value": "hello"
+  },
+  "parameters": {},
+  "expect": {
+   "type": "str"
+  }
+ }
+]

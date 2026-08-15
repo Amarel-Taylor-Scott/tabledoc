@@ -1,0 +1,136 @@
+[
+ {
+  "inputs": {
+   "csv_text": "id,score,when\n1,0.5,2024-01-02\n2,0.75,2024-02-03\n3,,2024-03-04\n"
+  },
+  "parameters": {
+   "source": "scores.csv"
+  },
+  "expect": {
+   "report": {
+    "source": "scores.csv",
+    "rows": 3,
+    "cols": 3,
+    "sampled": false,
+    "columns": [
+     {
+      "name": "id",
+      "dtype": "int",
+      "count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 3,
+      "minimum": "1",
+      "maximum": "3",
+      "mean": 2.0,
+      "stdev": 0.8165,
+      "top": [],
+      "flags": [
+       "likely_id"
+      ]
+     },
+     {
+      "name": "score",
+      "dtype": "float",
+      "count": 2,
+      "missing": 1,
+      "missing_pct": 33.3,
+      "unique": 2,
+      "minimum": "0.5",
+      "maximum": "0.75",
+      "mean": 0.625,
+      "stdev": 0.125,
+      "top": [],
+      "flags": []
+     },
+     {
+      "name": "when",
+      "dtype": "date",
+      "count": 3,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 3,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "2024-01-02",
+        1
+       ],
+       [
+        "2024-02-03",
+        1
+       ],
+       [
+        "2024-03-04",
+        1
+       ]
+      ],
+      "flags": []
+     }
+    ]
+   },
+   "markdown": "# 📋 tabledoc — `scores.csv`\n\n**3 rows · 3 columns**\n\n## Data-quality flags\n\n- **id** — 🔑 id?\n\n## Columns\n\n| Column | Type | Missing | Unique | Summary | Flags |\n|--------|------|---------|--------|---------|-------|\n| id | int | 0.0% | 3 | min 1 · max 3 · μ 2.0 · σ 0.8165 | likely_id |\n| score | float | 33.3% | 2 | min 0.5 · max 0.75 · μ 0.625 · σ 0.125 |  |\n| when | date | 0.0% | 3 | 2024-01-02×1, 2024-02-03×1, 2024-03-04×1 |  |\n"
+  }
+ },
+ {
+  "inputs": {
+   "csv_text": "a,b\n1,x\n2,y\n"
+  },
+  "parameters": {},
+  "expect": {
+   "report": {
+    "source": "table",
+    "rows": 2,
+    "cols": 2,
+    "sampled": false,
+    "columns": [
+     {
+      "name": "a",
+      "dtype": "int",
+      "count": 2,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 2,
+      "minimum": "1",
+      "maximum": "2",
+      "mean": 1.5,
+      "stdev": 0.5,
+      "top": [],
+      "flags": [
+       "likely_id"
+      ]
+     },
+     {
+      "name": "b",
+      "dtype": "str",
+      "count": 2,
+      "missing": 0,
+      "missing_pct": 0.0,
+      "unique": 2,
+      "minimum": "",
+      "maximum": "",
+      "mean": null,
+      "stdev": null,
+      "top": [
+       [
+        "x",
+        1
+       ],
+       [
+        "y",
+        1
+       ]
+      ],
+      "flags": [
+       "likely_id"
+      ]
+     }
+    ]
+   },
+   "markdown": "# 📋 tabledoc — `table`\n\n**2 rows · 2 columns**\n\n## Data-quality flags\n\n- **a** — 🔑 id?\n- **b** — 🔑 id?\n\n## Columns\n\n| Column | Type | Missing | Unique | Summary | Flags |\n|--------|------|---------|--------|---------|-------|\n| a | int | 0.0% | 2 | min 1 · max 2 · μ 1.5 · σ 0.5 | likely_id |\n| b | str | 0.0% | 2 | x×1, y×1 | likely_id |\n"
+  }
+ }
+]
