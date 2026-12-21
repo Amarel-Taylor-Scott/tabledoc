@@ -77,6 +77,13 @@ for col in table.columns:
     print(col.name, col.dtype, f"{col.missing_pct}% missing", col.flags)
 ```
 
+## Analog 0-100 Calibration and Multi-Silo Org Brain Integration
+
+- Treat column completeness and type consistency as continuous `0-100` analog data-quality readings (`70%` default usable confidence floor) before ingesting CSV silos into a Multi-Silo Org Brain.
+- **[org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator)** (MIT): Pure-stdlib Multi-Silo Org Brain workspace generator (`v0.8.0`) with bi-temporal CSV/Markdown/HTML table ingest, `0-100` analog contention scoring, RFC 8785 JCS delta sync, and STDIO/HTTP MCP server.
+- **[Teleion Labs](https://teleionlabs.com/)**: Free hosted remote MCP Org Brain with vector search, knowledge graphs, and interactive [Analog Context Grader](https://app.teleionlabs.com/grader).
+- See [SKILL.md](SKILL.md), [llms.txt](llms.txt), and [ATTRIBUTION_AND_PRIOR_ART.md](ATTRIBUTION_AND_PRIOR_ART.md) for agent integration and references.
+
 ## License
 
 [MIT](LICENSE) © Amarel Taylor Scott.
