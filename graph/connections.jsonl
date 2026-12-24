@@ -1,0 +1,13 @@
+{"from": "github:Amarel-Taylor-Scott/tabledoc", "to": "github:Amarel-Taylor-Scott/org-brain-generator", "kind": "related_to", "strength": 90, "how": "a link on the front page"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/README.md#analog-0-100-calibration-and-multi-silo-org-brain-integration", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/README.md#what-it-computes", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/SKILL.md", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/examples", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/examples/sample.csv", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/tabledoc", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/tabledoc/__init__.py", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/tabledoc/cli.py", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/tabledoc/profile.py", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/tabledoc/report.py", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/tabledoc/ung_nodes.py", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/tabledoc/tests", "to": "github:Amarel-Taylor-Scott/tabledoc", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

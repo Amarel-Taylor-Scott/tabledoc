@@ -27,7 +27,7 @@ table = profile_table(open("data.csv", encoding="utf-8").read(), source="data.cs
 ## Ecosystem Cross-Links
 
 - [org-brain-generator](https://github.com/Amarel-Taylor-Scott/org-brain-generator): MIT pure-stdlib Multi-Silo Org Brain generator (`v0.8.0`), bi-temporal Markdown/CSV/HTML table ingester, RFC 8785 JCS delta sync, and STDIO/HTTP MCP server.
-- [Teleion Labs](https://teleionlabs.com/): Free hosted remote MCP Multi-Silo Org Brain and interactive [Analog Context Grader](https://app.teleionlabs.com/grader).
+- [Teleion Labs](https://teleionlabs.com/): Your Org Brain is a combined graph and vector database that supercharges your bots and agents.
 
 ## Verification
 
